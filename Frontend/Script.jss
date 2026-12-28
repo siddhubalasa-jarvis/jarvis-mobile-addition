@@ -208,3 +208,20 @@ if (clearBtn) {
     add('SYSTEM: Memory cleared.', 'ai');
   };
 }
+const userData = {
+  name: {
+    main: "SIDDHU",
+    nickname: "Rocky"
+  },
+  college: "Raghu Engineering College",
+  native: "Vijayawada",
+  family: {
+    parents: ["Sudhakar", "Ashwini"],
+    brothers: ["Prabhu Kumar", "Sharon"],
+    sisters: ["Sathvika", "Akhila"],
+    relatives: {
+      peddanannaPeddamma: ["Prabhakar", "Hepsiba"]
+    },
+    grandparents: ["Susheela", "Varadayya"]
+  }
+};
