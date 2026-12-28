@@ -194,7 +194,7 @@ function sendMsg() {
   askGemini(t);
 }
 
-document.getElementById('send').onclick = sendMsg;
+document.getElementById('sendmsg').onclick = sendMsg;
 input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter') sendMsg();
 });
